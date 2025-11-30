@@ -16,7 +16,7 @@
     "@tailwindcss/vite": "^4.0.12",
     "firebase": "^11.4.0",
     "framer-motion": "^12.4.10",
-    "jspdf": "^3.0.0",
+    "jspdf": "^3.0.4",
     "jspdf-autotable": "^5.0.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
